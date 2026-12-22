@@ -112,9 +112,7 @@
                                     <span class="input-group-text bg-white border-end-0">
                                         <i class="bi bi-search text-muted"></i>
                                     </span>
-                                    <input type="text" name="search" class="form-control border-start-0" 
-                                           placeholder="Cari judul, penulis..." 
-                                           value="{{ request('search') }}">
+                                    <input type="text" name="search" class="form-control border-start-0" placeholder="Cari judul, penulis..."  value="{{ request('search') }}">
                                 </div>
                             </div>
 

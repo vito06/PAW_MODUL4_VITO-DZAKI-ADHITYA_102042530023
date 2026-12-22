@@ -7,7 +7,7 @@ use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\Hash;
 
 class AdminSeeder extends Seeder
-{
+{d
     /**
      * Membuat akun Admin Perpustakaan dan Mahasiswa default.
      */
